@@ -1,0 +1,28 @@
+LINUX ADMINISTRATION TOOLKIT
+FINAL TESTING REPORT
+
+TEST 1: System Monitoring
+Result: CPU, RAM and Disk monitoring executed.
+
+TEST 2: Backup
+Result: Backup archive created successfully.
+
+TEST 3: Restore
+Result: Backup files restored successfully.
+
+TEST 4: Log Analysis
+Result: Errors, warnings and information counted.
+
+TEST 5: Empty Log
+Result: Zero errors reported.
+
+TEST 6: Invalid Backup Directory
+Result: Error message displayed correctly.
+
+TEST 7: Dashboard
+Result: Menu-driven operations tested.
+
+CONCLUSION:
+The Linux Administration Toolkit integrates
+monitoring, backup, restore, log analysis
+and reporting using Bash scripting.
